@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Analytics Opt-Out | ArabCamelRacing.com</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <main class="section">
+    <div class="container prose">
+      <h1>Analytics Opt-Out</h1>
+      <p id="status">Checking your browser preference...</p>
+      <p>
+        <button class="btn-gold" id="optout" type="button">Disable Analytics in This Browser</button>
+        <button class="btn-outline" id="optin" type="button" style="color:#0B132B;border-color:#0B132B;margin-inline-start:8px">Re-enable Analytics</button>
+      </p>
+      <p><a href="../index.html">&larr; Back to ArabCamelRacing.com</a></p>
+    </div>
+  </main>
+  <script>
+    function render(){
+      var off = localStorage.getItem("inf_notrack")==="1" || localStorage.getItem("infinitle_notrack")==="1";
+      document.getElementById("status").textContent = off ? "Analytics is currently DISABLED in this browser." : "Analytics is currently enabled in this browser.";
+    }
+    document.getElementById("optout").onclick = function(){ localStorage.setItem("inf_notrack","1"); localStorage.setItem("infinitle_notrack","1"); render(); };
+    document.getElementById("optin").onclick = function(){ localStorage.removeItem("inf_notrack"); localStorage.removeItem("infinitle_notrack"); render(); };
+    render();
+  </script>
+</body>
+</html>

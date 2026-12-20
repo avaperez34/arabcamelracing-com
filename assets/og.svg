@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="55%" stop-color="#162447"/>
+      <stop offset="100%" stop-color="#3B2614"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89432"/>
+      <stop offset="50%" stop-color="#F4D58D"/>
+      <stop offset="100%" stop-color="#C89432"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="18" fill="none" stroke="url(#gold)" stroke-width="2.5" opacity="0.65"/>
+  <text x="80" y="130" fill="#E5B95C" font-family="Georgia,serif" font-size="26" letter-spacing="5">INDEPENDENT MIDDLE EAST CAMEL RACING GUIDE</text>
+  <text x="80" y="270" fill="#FAF5EA" font-family="Georgia,serif" font-weight="700" font-size="76">ArabCamelRacing.com</text>
+  <text x="80" y="345" fill="#F4D58D" font-family="Tahoma,sans-serif" font-size="40">سباقات الهجن العربية في الشرق الأوسط</text>
+  <text x="80" y="430" fill="#D5C8B0" font-family="sans-serif" font-size="26">Festivals · Racetracks · Breeds · Robot Jockeys · Mazayna · GCC &amp; Arab World</text>
+  <line x1="80" y1="505" x2="1120" y2="505" stroke="url(#gold)" stroke-width="2" opacity="0.6"/>
+  <text x="80" y="555" fill="#C89432" font-family="sans-serif" font-size="22">Part of the Infinitle Network · Bilingual EN &amp; AR · Verified Data Only</text>
+</svg>
