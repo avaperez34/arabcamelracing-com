@@ -29,6 +29,8 @@ jobs:
             base64 -d "$f" > "${f%.b64}"
             rm -f "$f"
           done
+      - name: Apply Infinitle shared redesign & logo
+        run: python3 .github/scripts/apply_redesign.py
       - name: Remove non-site files
         run: rm -rf .github
       - uses: actions/configure-pages@v5
